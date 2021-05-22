@@ -15,3 +15,8 @@ The -type 'f' forces the command to only act on files and skip directories. this
 
 # How to identify same-content files on Linux
 https://www.networkworld.com/article/3390204/how-to-identify-same-content-files-on-linux.html#:~:text=Probably%20the%20easiest%20way%20to,extra%20lines%20are%20in%20backup.
+
+
+dmesg command
+netstat command
+apparmor
