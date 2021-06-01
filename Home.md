@@ -18,6 +18,8 @@ https://www.networkworld.com/article/3390204/how-to-identify-same-content-files-
 
 
 dmesg command - https://linuxize.com/post/dmesg-command-in-linux/
+
 netstat command
-apparmor
+
+apparmor - https://ubuntu.com/server/docs/security-apparmor
 
